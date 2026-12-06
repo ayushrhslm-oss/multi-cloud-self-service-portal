@@ -4,7 +4,9 @@
 
 A guided cloud intake and approval workspace built to explore how platform teams can make service requests easier to understand and hand over. Choose AWS or Azure, configure a fictional service, submit for approval, then follow the simulated provisioning and recovery states.
 
-[Read the portfolio case study](https://ayushahirahsalem.framer.website/multi-cloud-self-service-portal) · [Architecture and decisions](docs/architecture.md) · [Verification evidence](docs/verification.md)
+[Try the live demo](https://aiu-lab-engineering-demos.ayu-aiulab.chatgpt.site/cloud) · [Read the portfolio case study](https://ayushahirahsalem.framer.website/multi-cloud-self-service-portal) · [Architecture and decisions](docs/architecture.md) · [Verification evidence](docs/verification.md)
+
+The [hosted implementation](https://github.com/ayushrhslm-oss/engineering-demo-lab) reuses this interface and domain workflow with anonymous, isolated database sessions. The hosted smoke test verifies the complete request lifecycle, approval ordering, fictional failure and recovery, session separation and reset. No sign in or cloud credentials are required.
 
 > This is an independently implemented educational reconstruction using fictional records. It does not reproduce an employer interface, use employer data, call AWS or Azure, create resources, or measure enterprise outcomes. Demo roles are intentionally selectable and do not represent real authentication.
 
@@ -16,7 +18,7 @@ A guided cloud intake and approval workspace built to explore how platform teams
 | Software engineering      | React and TypeScript interface, Node HTTP API, domain validation and persistence |
 | Forward deployed delivery | A traceable request lifecycle, exception handling and recovery walkthrough       |
 | Quality verification      | Seven passing automated checks covering domain rules and HTTP persistence        |
-| Boundaries                | Independent local demonstration; no real cloud resources or employer systems     |
+| Boundaries                | Independent demonstration; no real cloud resources or employer systems           |
 
 ## What works
 
@@ -69,7 +71,7 @@ Seven automated tests cover valid requests, provider consistency, validation, ro
 
 ## Evidence and ownership
 
-The first implementation was generated with AI assisted coding (Codex) from the portfolio product brief. It is a working draft for Ayu to review, refine and validate before public release. The repository documents what the demo actually does and what it does not do.
+This independent portfolio reconstruction was developed with AI assisted coding (Codex) from the portfolio product brief. Its implementation, regression checks and architectural decisions are publicly available for technical review. The repository documents the actual behaviour and limitations of the demonstration, including what is simulated.
 
 The public reconstruction demonstrates product definition, full stack implementation, API design, state modelling, validation and documented handover. It is separate from the professional work discussed in the case study. No production LLM, cloud integration, formal permissions model or enterprise deployment is claimed.
 
