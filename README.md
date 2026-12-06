@@ -10,13 +10,13 @@ A guided cloud intake and approval workspace built to explore how platform teams
 
 ## Recruiter quick read
 
-| Evidence | What to inspect |
-| --- | --- |
-| Product definition | Provider specific intake, explicit ownership and approval state |
-| Software engineering | React and TypeScript interface, Node HTTP API, domain validation and persistence |
-| Forward deployed delivery | A traceable request lifecycle, exception handling and recovery walkthrough |
-| Quality verification | Seven passing automated checks covering domain rules and HTTP persistence |
-| Boundaries | Independent local demonstration; no real cloud resources or employer systems |
+| Evidence                  | What to inspect                                                                  |
+| ------------------------- | -------------------------------------------------------------------------------- |
+| Product definition        | Provider specific intake, explicit ownership and approval state                  |
+| Software engineering      | React and TypeScript interface, Node HTTP API, domain validation and persistence |
+| Forward deployed delivery | A traceable request lifecycle, exception handling and recovery walkthrough       |
+| Quality verification      | Seven passing automated checks covering domain rules and HTTP persistence        |
+| Boundaries                | Independent local demonstration; no real cloud resources or employer systems     |
 
 ## What works
 
