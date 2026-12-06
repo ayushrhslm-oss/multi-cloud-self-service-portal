@@ -52,4 +52,4 @@ The domain logic is tested in isolation. The integration scenario uses a real ep
 
 ## Deployment boundary
 
-The app is intentionally local only. Before exposing a hosted service, add server issued sessions, access control, tenant isolation, a database, operational monitoring, rate limits and secrets management. Keep a public demo entirely separate from employer resources.
+This Node repository remains a local implementation. The separate [hosted adapter](https://github.com/ayushrhslm-oss/engineering-demo-lab) reuses its workflow rules with isolated, revision-aware database sessions, and is available as a [live demonstration](https://aiu-lab-engineering-demos.ayu-aiulab.chatgpt.site/cloud). See the [hosted architecture and operational decisions](https://github.com/ayushrhslm-oss/engineering-demo-lab/blob/main/docs/architecture.md). Real cloud integration would additionally require production identity, access control, monitoring, rate limits and secrets management. No real cloud resources are connected.
