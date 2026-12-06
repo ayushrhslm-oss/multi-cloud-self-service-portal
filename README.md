@@ -4,9 +4,19 @@
 
 A guided cloud intake and approval workspace built to explore how platform teams can make service requests easier to understand and hand over. Choose AWS or Azure, configure a fictional service, submit for approval, then follow the simulated provisioning and recovery states.
 
-[Read the portfolio case study](https://rational-speech-231307.framer.app/multi-cloud-self-service-portal)
+[Read the portfolio case study](https://ayushahirahsalem.framer.website/multi-cloud-self-service-portal) · [Architecture and decisions](docs/architecture.md) · [Verification evidence](docs/verification.md)
 
 > This is an independently implemented educational reconstruction using fictional records. It does not reproduce an employer interface, use employer data, call AWS or Azure, create resources, or measure enterprise outcomes. Demo roles are intentionally selectable and do not represent real authentication.
+
+## Recruiter quick read
+
+| Evidence | What to inspect |
+| --- | --- |
+| Product definition | Provider specific intake, explicit ownership and approval state |
+| Software engineering | React and TypeScript interface, Node HTTP API, domain validation and persistence |
+| Forward deployed delivery | A traceable request lifecycle, exception handling and recovery walkthrough |
+| Quality verification | Seven passing automated checks covering domain rules and HTTP persistence |
+| Boundaries | Independent local demonstration; no real cloud resources or employer systems |
 
 ## What works
 
